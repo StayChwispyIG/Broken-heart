@@ -1,5 +1,5 @@
 @font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-@font-face{font-family:Unifraktur;src:url(fonts/unifraktur.woff2) format("woff2");font-weight:700;font-display:block}
+@font-face{font-family:"Grenze Gotisch";src:url(fonts/grenze.woff2) format("woff2");font-weight:700;font-display:block}
 @font-face{font-family:"Space Mono";src:url(fonts/spacemono-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Space Mono";src:url(fonts/spacemono-700.woff2) format("woff2");font-weight:700;font-display:swap}
 
@@ -8,7 +8,7 @@
   --ink-2:#141212;--ink-3:#1c1a19;
   --bone-dim:rgba(233,227,214,.66);--bone-line:rgba(233,227,214,.16);
   --ink-dim:rgba(11,10,10,.66);--ink-line:rgba(11,10,10,.18);
-  --black:"Unifraktur","UnifrakturCook",serif;
+  --black:"Grenze Gotisch",serif;
   --sans:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
   --mono:"Space Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
   --pad:clamp(20px,3.6vw,56px);
