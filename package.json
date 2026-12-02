@@ -1,0 +1,7 @@
+{
+  "name": "broken-heart-preview",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs index.html" },
+  "devDependencies": { "animejs": "^4.5.0", "esbuild": "^0.28.2" }
+}
